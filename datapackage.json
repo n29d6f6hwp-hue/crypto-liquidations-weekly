@@ -1,0 +1,215 @@
+{
+  "name": "crypto-liquidations-weekly",
+  "title": "Crypto liquidations, weekly",
+  "description": "Weekly totals of liquidated leveraged positions on the perpetual markets of Binance, Bybit, OKX, Hyperliquid, Gate, HTX, Bitfinex, Kraken, dYdX and Deribit.",
+  "homepage": "https://chartsgg.com/liquidation-report",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Charts – weekly crypto liquidation report",
+      "path": "https://chartsgg.com/liquidation-report"
+    }
+  ],
+  "keywords": [
+    "crypto",
+    "liquidations",
+    "derivatives",
+    "perpetual futures",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "weekly",
+      "path": "data/weekly.csv",
+      "description": "One row per week, Monday to Sunday in UTC",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "from",
+            "type": "date",
+            "description": "First day of the week. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "to",
+            "type": "date",
+            "description": "Last day of the week, inclusive. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "total_usd",
+            "type": "integer",
+            "description": "Liquidated size in US dollars, longs plus shorts"
+          },
+          {
+            "name": "long_usd",
+            "type": "integer",
+            "description": "Liquidated longs in US dollars"
+          },
+          {
+            "name": "short_usd",
+            "type": "integer",
+            "description": "Liquidated shorts in US dollars"
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of liquidations"
+          },
+          {
+            "name": "exchanges_count",
+            "type": "integer",
+            "description": "Number of exchanges in the week"
+          },
+          {
+            "name": "hours",
+            "type": "integer",
+            "description": "Hours of the week covered by the data, out of 168"
+          }
+        ],
+        "primaryKey": [
+          "from"
+        ]
+      }
+    },
+    {
+      "name": "weekly_by_exchange",
+      "path": "data/weekly_by_exchange.csv",
+      "description": "One row per week and exchange",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "from",
+            "type": "date",
+            "description": "First day of the week. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "to",
+            "type": "date",
+            "description": "Last day of the week, inclusive. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "exchange",
+            "type": "string",
+            "description": "Exchange name"
+          },
+          {
+            "name": "usd",
+            "type": "integer",
+            "description": "Liquidated size in US dollars"
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of liquidations"
+          },
+          {
+            "name": "long_count",
+            "type": "integer",
+            "description": "Number of liquidated longs"
+          },
+          {
+            "name": "short_count",
+            "type": "integer",
+            "description": "Number of liquidated shorts"
+          }
+        ],
+        "primaryKey": [
+          "from",
+          "exchange"
+        ]
+      }
+    },
+    {
+      "name": "weekly_by_asset",
+      "path": "data/weekly_by_asset.csv",
+      "description": "One row per week and asset, the 30 assets with the largest liquidated size",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "from",
+            "type": "date",
+            "description": "First day of the week. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "to",
+            "type": "date",
+            "description": "Last day of the week, inclusive. Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "asset",
+            "type": "string",
+            "description": "Asset name as reported by the exchanges"
+          },
+          {
+            "name": "long_usd",
+            "type": "integer",
+            "description": "Liquidated longs in US dollars"
+          },
+          {
+            "name": "short_usd",
+            "type": "integer",
+            "description": "Liquidated shorts in US dollars"
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of liquidations"
+          }
+        ],
+        "primaryKey": [
+          "from",
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "daily",
+      "path": "data/daily.csv",
+      "description": "One row per day in UTC",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Date in UTC, YYYY-MM-DD"
+          },
+          {
+            "name": "long_usd",
+            "type": "integer",
+            "description": "Liquidated longs in US dollars"
+          },
+          {
+            "name": "short_usd",
+            "type": "integer",
+            "description": "Liquidated shorts in US dollars"
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Number of liquidations"
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    }
+  ]
+}
