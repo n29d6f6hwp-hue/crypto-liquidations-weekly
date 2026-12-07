@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it with a link to https://chartsgg.com/liquidation-report"
+type: dataset
+title: "Crypto liquidations, weekly"
+abstract: "Weekly totals of liquidated leveraged positions on the perpetual markets of Binance, Bybit, OKX, Hyperliquid, Gate, HTX, Bitfinex, Kraken, dYdX and Deribit: by week, day, exchange and asset."
+authors:
+  - name: "Charts"
+    website: "https://chartsgg.com"
+url: "https://chartsgg.com/liquidation-report"
+repository-code: "https://github.com/n29d6f6hwp-hue/crypto-liquidations-weekly"
+license: CC-BY-4.0
+keywords:
+  - crypto
+  - liquidations
+  - derivatives
+  - perpetual futures
+  - open data
