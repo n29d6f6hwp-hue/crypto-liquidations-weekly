@@ -32,6 +32,8 @@ Perpetual markets of Binance, Bybit, OKX, Hyperliquid, Gate, HTX, Bitfinex, Krak
 
 The live pages with the same data: [weekly liquidation report](https://chartsgg.com/liquidation-report) and [crypto liquidations, last 24 hours](https://chartsgg.com/crypto-liquidations).
 
+The same files are on Kaggle: [Crypto Liquidations Weekly: 10 Exchanges](https://www.kaggle.com/datasets/chartsgg/crypto-liquidations-weekly-10-exchanges).
+
 ## License and citation
 
 The data is under [CC BY 4.0](LICENSE). It is free to use and quote with a link to https://chartsgg.com/liquidation-report
